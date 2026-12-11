@@ -4,6 +4,10 @@ CivicFoodRescue is a full-stack food rescue platform designed to connect food do
 
 The platform allows donors to list surplus food, recipient organizations to claim available donations, and volunteers to coordinate pickups. It also includes an AI-powered assistant called **GreenLink** to help users navigate the platform and learn about food rescue.
 
+## Application Preview
+<img width="1525" height="682" alt="civicfooddonor" src="https://github.com/user-attachments/assets/122493d7-c65d-416f-886e-2accd107d2c2" />
+
+
 ## Features
 
 ### User Roles
